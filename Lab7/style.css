@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, sans-serif; color: #23332d; background: #edf2ef; }
+body { margin: 0; padding: 48px 16px; }
+.app { max-width: 650px; margin: auto; padding: 32px; border: 1px solid #d5dfd9; border-radius: 16px; background: #fff; box-shadow: 0 12px 35px #20352c12; }
+.app-header { border-bottom: 1px solid #dce5e0; padding-bottom: 20px; margin-bottom: 24px; }
+h1 { margin: 0; font-size: 34px; letter-spacing: -1px; }
+.app-header p { color: #52665c; margin: 8px 0 0; line-height: 1.5; }
+label { font-weight: 600; }
+.add-form > label, .edit-form > label { display: block; margin-bottom: 10px; }
+.add-row { display: flex; gap: 10px; }
+input, button { font: inherit; }
+input:not([type="checkbox"]) { width: 100%; min-width: 0; border: 1px solid #91a99b; border-radius: 8px; padding: 12px; color: inherit; background: #fff; }
+button { cursor: pointer; border: 1px solid #90a498; border-radius: 8px; color: #23332d; background: white; padding: 10px 15px; font-weight: 600; }
+button:hover:not(:disabled) { background: #edf4ef; }
+button.primary, .filter[aria-pressed="true"] { background: #245c43; color: white; border-color: #245c43; }
+button.primary:hover:not(:disabled), .filter[aria-pressed="true"]:hover { background: #194833; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button.danger { color: #a32736; border-color: #e6b6bc; }
+button.danger:hover { background: #fff0f2; }
+:focus-visible { outline: 3px solid #156ab6; outline-offset: 3px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 25px 0; }
+.filter { flex: 1 1 auto; }
+.list-heading { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+h2 { font-size: 19px; margin: 0; }
+.list-heading p { color: #52665c; font-size: 14px; margin: 0; }
+.task-list { padding: 0; margin: 14px 0 0; list-style: none; display: grid; gap: 10px; }
+.task { border: 1px solid #dce5e0; padding: 16px; border-radius: 10px; }
+.task-name { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+.task-name label { overflow-wrap: anywhere; font-weight: 500; line-height: 1.4; }
+input[type="checkbox"] { width: 21px; height: 21px; flex-shrink: 0; accent-color: #245c43; margin: 0; cursor: pointer; }
+.completed { text-decoration: line-through; color: #5c7063; }
+.actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.edit-form .actions { margin-top: 12px; }
+.empty { padding: 24px 12px; text-align: center; border: 1px dashed #90a498; border-radius: 10px; color: #52665c; }
+@media (max-width: 480px) {
+  body { padding: 16px 10px; }
+  .app { padding: 18px; }
+  .add-row { flex-direction: column; }
+  .actions button { flex: 1; }
+  h1 { font-size: 30px; }
+}
